@@ -2,7 +2,7 @@ import random
 
 inson_achko = 0
 kampyuter_achko = 0
-ls = ["tosh", "qaychi", "qogoz"] # tosh > qaychini | qaychi > qogozni | qogoz > toshni
+ls = ["tosh", "qaychi", "qogoz"]
 while True:
     inson = int(input("1. tosh\n2.qaychi\n3.qogoz\n >>>"))
     kampyuter = random.randint(1,3)
